@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Delete To_Do Item
+{% endblock title %}
+
+{% block body %}
+<h1>Delete Todo item</h1>
+<form method="post">{% csrf_token %}
+    <p>Are you sure you want to delete "{{ object }}"?</p>
+    <input class="btn btn-danger" type="submit" value="Confirm">
+</form>
+
+{% endblock body %}

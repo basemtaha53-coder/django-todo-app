@@ -1,0 +1,11 @@
+body {
+background: url("/static/images/background.png");
+}
+
+.maindiv{
+position: absolute;
+  left: 50%;
+  TOP: 40%
+  -mekbit-transform: translate(-50%, -50%);
+  transform: translate(-50%, 50%);
+}

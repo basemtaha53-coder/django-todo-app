@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+{% block title %}
+    New To_Do Item
+{% endblock title %}
+
+{% block body %}
+<h1>New Todo item</h1>
+<form method="post">
+    {% csrf_token %}
+    {{form|crispy}}
+    <input class="btn btn-success" type="submit" value="Add">
+</form>
+{% endblock body %}

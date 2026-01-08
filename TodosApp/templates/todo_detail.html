@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    To_do Detail
+{% endblock title %}
+
+{% block body %}
+
+<h3>{{object.text}}</h3>
+<a href="/edit/{{object.id}}">Edit</a>
+<a href="/delete/{{object.id}}">delete</a>
+{% endblock body %}
